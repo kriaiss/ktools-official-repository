@@ -1,0 +1,397 @@
+{
+  "name": "official",
+  "ktools": {
+    "name": "ktools",
+    "author": "kriaiss",
+    "version": "2.0.0",
+    "ktools_version": "2.0.0",
+    "description": "modular plugin manager, global hotkey hub, and updater for macos",
+    "readme": "menu bar hub for managing plugins, repositories, global shortcuts, and updates on macos.\n\n**highlights:**\n- **plugins & repositories**: install, update, import from `.zip`, reload, and remove plugins across official or custom repositories\n- **global hotkeys**: bind, clear, and reset system-wide shortcuts with conflict detection across installed plugins\n- **updates & dependencies**: manual or scheduled update checks that preserve your settings, plus automatic dependency installation\n- **interface & diagnostics**: liquid glass windows (with system blur on older macos), toast notifications, and live log viewer\n- a marketing tactic to make you install it\n\n**requires:** macos (accessibility & input monitoring permissions for hotkeys), python 3.9+ · **dependencies:** `pyqt6`, `pyobjc-core`, `pyobjc-framework-cocoa`, `pyobjc-framework-quartz`",
+    "preview": "ktools_pmanager_dark.png",
+    "screenshots": [
+      "ktools_pmanager_dark.png",
+      "ktools_pmanager_light.png",
+      "ktools_repos_dark.png",
+      "ktools_repos_light.png",
+      "ktools_updates_dark.png",
+      "ktools_updates_light.png",
+      "ktools_hotkeys_dark.png",
+      "ktools_hotkeys_light.png",
+      "ktools_dmanager_dark.png",
+      "ktools_dmanager_light.png",
+      "ktools_about_dark.png",
+      "ktools_about_light.png",
+      "ktools_logs_dark.png",
+      "ktools_logs_light.png"
+    ],
+    "dependencies": [
+      "pyqt6",
+      "pyobjc-core",
+      "pyobjc-framework-cocoa",
+      "pyobjc-framework-quartz"
+    ],
+    "preserve": [
+      "hotkeys.json",
+      "ktools_settings.json",
+      ".venv",
+      ".venv_test",
+      "venv",
+      ".git",
+      "dev_logs",
+      "dev_scripts",
+      "scratch"
+    ],
+    "id": "ktools",
+    "download_url": "ktools/ktools.zip"
+  },
+  "plugins": {
+    "kawaiike": {
+      "name": "kawaiike",
+      "author": "kriaiss",
+      "version": "1.0.2",
+      "ktools_version": "2.0.0",
+      "description": "keeps your mac awake on demand from the menu bar",
+      "readme": "one-click anti-sleep toggle in the menu bar to keep your mac awake (may work unstably due to macos limitations).\n\n**highlights:**\n- **sleep prevention**: blocks display sleep, idle sleep, and system sleep while active\n- **menu bar toggle**: switch between `kawaiike inactive` and `kawaiike active` with status notifications\n\n**requires:** none · **dependencies:** none",
+      "preview": "kawaiike_dark.png",
+      "screenshots": [
+        "kawaiike_dark.png",
+        "kawaiike_light.png"
+      ],
+      "dependencies": [],
+      "preserve": [],
+      "id": "kawaiike",
+      "download_url": "kawaiike/kawaiike.zip"
+    },
+    "kdashaddon_knotes": {
+      "name": "kdashaddon knotes",
+      "author": "kriaiss",
+      "version": "1.0.0",
+      "ktools_version": "2.0.0",
+      "description": "scratchpad widget addon for kdash with one-click apple notes export",
+      "readme": "persistent scratchpad widget addon for `kdash` with instant export to apple notes.\n\n**highlights:**\n- **auto-saved draft**: saves your notes automatically as you type and keeps them across restarts\n- **apple notes export**: press `⌘↵`, `⌘s`, or `+ note` to send your draft to apple notes (first line as heading, bullet lines as lists)\n- **context menu**: right-click to save to apple notes, open apple notes, or clear the draft\n\n**requires:** `kshell`, `kshelladdon_kdash` · **dependencies:** none",
+      "preview": "knotes_dark.png",
+      "screenshots": [
+        "knotes_dark.png",
+        "knotes_light.png"
+      ],
+      "dependencies": [],
+      "preserve": [
+        "kdashaddon_knotes.json"
+      ],
+      "id": "kdashaddon_knotes",
+      "download_url": "kdashaddon_knotes/kdashaddon_knotes.zip"
+    },
+    "kdocktools": {
+      "name": "kdocktools",
+      "author": "kriaiss",
+      "version": "1.0.0",
+      "ktools_version": "2.0.0",
+      "description": "multi-monitor dock lock and display switcher for macos",
+      "readme": "multi-monitor dock controller for locking the macos dock to a chosen display or moving it cleanly (may work unstably due to macos limitations).\n\n**highlights:**\n- **display lock**: prevents accidental cursor touches along the bottom edge of other monitors from moving the dock\n- **dock switcher**: pick a monitor from the **dock tools** menu and touch its bottom edge to move and lock the dock there\n- **dock controls & hotkey**: toggle **auto-hide dock**, trigger **restart dock**, and bind a global **toggle dock lock** shortcut\n\n**requires:** macos accessibility & input monitoring permissions · **dependencies:** none",
+      "preview": "kdocktools_dark.png",
+      "screenshots": [
+        "kdocktools_dark.png",
+        "kdocktools_light.png"
+      ],
+      "dependencies": [],
+      "hotkeys": {
+        "toggle_lock": {
+          "label": "toggle dock lock",
+          "hotkey": "",
+          "callback": "toggle_lock"
+        }
+      },
+      "preserve": [
+        "config.json"
+      ],
+      "id": "kdocktools",
+      "download_url": "kdocktools/kdocktools.zip"
+    },
+    "kpaper": {
+      "name": "kpaper",
+      "author": "kriaiss",
+      "version": "1.0.2",
+      "ktools_version": "2.0.0",
+      "description": "looping video wallpaper player and desktop widget host for macos",
+      "readme": "looping desktop video wallpaper player and desktop widget host for macos.\n\n**highlights:**\n- **video wallpapers**: plays muted looping `.mp4` and `.mov` videos behind desktop icons on the chosen monitor\n- **power-aware playback**: pauses automatically when your mac sleeps or locks and resumes on wake\n- **static wallpaper sync**: optionally updates your macos desktop wallpaper image from the video (requires `ffmpeg`)\n- **controls & widgets**: toggle playback, pick a video file, switch monitor, and display desktop widget plugins\n\n**requires:** optional `ffmpeg` (only for static wallpaper sync) · **dependencies:** none",
+      "preview": "kpaper_dark.png",
+      "screenshots": [
+        "kpaper_dark.png",
+        "kpaper_light.png"
+      ],
+      "dependencies": [],
+      "settings": [
+        "toggle wallpaper",
+        "select video wallpaper",
+        "change monitor"
+      ],
+      "preserve": [
+        "kpaper.json"
+      ],
+      "id": "kpaper",
+      "download_url": "kpaper/kpaper.zip"
+    },
+    "kpaperaddon_kclock": {
+      "name": "kpaperaddon kclock",
+      "author": "kriaiss",
+      "version": "1.0.2",
+      "ktools_version": "2.0.0",
+      "description": "desktop clock, date, weather, and now playing widget for kpaper",
+      "readme": "desktop clock, date, weather, and media track widget displayed directly on your wallpaper.\n\n**highlights:**\n- **toggleable elements**: independently show or hide clock (`24h`/`12h`), date, weather, and now playing track\n- **customization**: customize weather city, text color, clock font, and secondary font in plugin settings\n- **sleep-aware updates**: pauses updates during sleep and resumes automatically when your mac wakes\n\n**requires:** `kpaper`, optional `nowplaying-cli` (only for media track display) · **dependencies:** none",
+      "preview": "kclock_dark.png",
+      "screenshots": [
+        "kclock_dark.png",
+        "kclock_light.png"
+      ],
+      "dependencies": [],
+      "settings": [
+        "toggle clock",
+        "toggle date",
+        "toggle weather",
+        "toggle now playing",
+        "toggle time format",
+        "change city",
+        "change color",
+        "change clock font",
+        "change other font"
+      ],
+      "preserve": [
+        "kpaperaddon_kclock.json"
+      ],
+      "id": "kpaperaddon_kclock",
+      "download_url": "kpaperaddon_kclock/kpaperaddon_kclock.zip"
+    },
+    "kshell": {
+      "name": "kshell",
+      "author": "kriaiss",
+      "version": "1.0.4",
+      "ktools_version": "2.0.0",
+      "description": "tabbed liquid glass overlay and desktop widget host",
+      "readme": "tabbed liquid glass workspace overlay and desktop widget container for tool plugins.\n\n**highlights:**\n- **keyboard navigation**: open or close with `cmd+space` (customizable), switch tabs with `⌘1`–`⌘0` or `⌘←`/`⌘→`, and dismiss with `esc`\n- **desktop widget mode**: toggle between a floating overlay and a persistent desktop widget view on your wallpaper\n- **tab pinning & sync**: right-click tabs to pin different startup tabs per mode or keep them synced via **toggle tab sync**\n\n**requires:** optional `kpaper` (only for desktop widget mode) · **dependencies:** none",
+      "preview": "kshell_dark.png",
+      "screenshots": [
+        "kshell_dark.png",
+        "kshell_light.png"
+      ],
+      "dependencies": [],
+      "settings": [
+        "toggle desktop widget",
+        "toggle tab sync"
+      ],
+      "hotkeys": {
+        "toggle_kshell": {
+          "label": "open kshell",
+          "hotkey": "cmd+space",
+          "callback": "toggle_kshell"
+        }
+      },
+      "preserve": [
+        "kshell.json"
+      ],
+      "id": "kshell",
+      "download_url": "kshell/kshell.zip"
+    },
+    "kshelladdon_clipbored": {
+      "name": "kshelladdon clipbored",
+      "author": "kriaiss",
+      "version": "1.0.1",
+      "ktools_version": "2.0.0",
+      "description": "searchable session clipboard history tab for kshell",
+      "readme": "searchable session clipboard text history tab inside `kshell`.\n\n**highlights:**\n- **automatic history**: collects up to 100 unique copied text entries during your session without duplicates\n- **live search**: filter saved snippets instantly as you type\n- **card actions**: click `copy` to place an item back on the clipboard (closing `kshell`) or `remove` to delete it\n\n**requires:** `kshell` · **dependencies:** none",
+      "preview": "clipbored_dark.png",
+      "screenshots": [
+        "clipbored_dark.png",
+        "clipbored_light.png"
+      ],
+      "dependencies": [],
+      "preserve": [],
+      "id": "kshelladdon_clipbored",
+      "download_url": "kshelladdon_clipbored/kshelladdon_clipbored.zip"
+    },
+    "kshelladdon_kdash": {
+      "name": "kshelladdon kdash",
+      "author": "kriaiss",
+      "version": "1.0.0",
+      "ktools_version": "2.0.0",
+      "description": "horizontal snap-grid widget dashboard tab for kshell with addon support",
+      "readme": "horizontally scrolling snap-grid widget dashboard tab for `kshell` with built-in and add-on cards.\n\n**highlights:**\n- **14 built-in widgets**: clock, mini clock, weather, system info (compact & full), battery, storage, quick launch, calendar, timer, calculator, now playing, to-do list, and world clock\n- **editable grid layout**: drag cards onto grid slots, add or remove widgets via `+ add widget`, and configure apps, city, or time zones\n- **addon widgets**: automatically loads extra dashboard widget plugins such as `kdashaddon_knotes`\n\n**requires:** `kshell`, optional `psutil` (`sysinfo`/`battery`) and `nowplaying-cli` (`nowplaying`) · **dependencies:** none",
+      "preview": "kdash_dark.png",
+      "screenshots": [
+        "kdash_dark.png",
+        "kdash_light.png"
+      ],
+      "dependencies": [],
+      "preserve": [
+        "kdash.json"
+      ],
+      "id": "kshelladdon_kdash",
+      "download_url": "kshelladdon_kdash/kshelladdon_kdash.zip"
+    },
+    "kshelladdon_klaunchpad": {
+      "name": "kshelladdon klaunchpad",
+      "author": "kriaiss",
+      "version": "1.1.0",
+      "ktools_version": "2.0.0",
+      "description": "list and 5-column grid macos application launcher tab for kshell",
+      "readme": "keyboard-driven macos application launcher tab inside `kshell` with list and grid views.\n\n**highlights:**\n- **automatic app list**: scans installed macos applications and refreshes automatically when apps are added or removed\n- **list & 5-column grid (`☰` / `⊞`)**: switch smoothly between list view and a 5-column icon grid\n- **filter & launch**: search apps as you type, move with arrow keys, and press `return` to launch\n\n**requires:** `kshell` · **dependencies:** none",
+      "preview": "klaunchpad_dark.png",
+      "screenshots": [
+        "klaunchpad_dark.png",
+        "klaunchpad_light.png",
+        "klaunchpad_grid_dark.png",
+        "klaunchpad_grid_light.png"
+      ],
+      "dependencies": [],
+      "preserve": [
+        "klaunchpad.json"
+      ],
+      "id": "kshelladdon_klaunchpad",
+      "download_url": "kshelladdon_klaunchpad/kshelladdon_klaunchpad.zip"
+    },
+    "kshelladdon_kpick": {
+      "name": "kshelladdon kpick",
+      "author": "kriaiss",
+      "version": "1.0.1",
+      "ktools_version": "2.0.0",
+      "description": "screen color picker and hex/rgb/hsl/cmyk converter tab for kshell",
+      "readme": "screen eyedropper, color palette, and multi-format converter tab inside `kshell`.\n\n**highlights:**\n- **eyedropper & palette**: sample any pixel from your screen or pick a color from the palette dialog\n- **format conversion**: view matching `hex`, `rgb`, `hsl`, and `cmyk` values with one-click copy to clipboard\n\n**requires:** `kshell` · **dependencies:** none",
+      "preview": "kpick_dark.png",
+      "screenshots": [
+        "kpick_dark.png",
+        "kpick_light.png"
+      ],
+      "dependencies": [],
+      "preserve": [],
+      "id": "kshelladdon_kpick",
+      "download_url": "kshelladdon_kpick/kshelladdon_kpick.zip"
+    },
+    "kshelladdon_ksearch": {
+      "name": "kshelladdon ksearch",
+      "author": "kriaiss",
+      "version": "1.0.1",
+      "ktools_version": "2.0.0",
+      "description": "quick web search bar tab for kshell with switchable search engines",
+      "readme": "single-line web search bar inside `kshell` with instant engine switching and custom engines.\n\n**highlights:**\n- **switchable engines**: press `tab` to cycle between google, yandex, youtube, github, and custom engines\n- **browser launch**: type a query and press `return` to open search results directly in your default web browser\n- **custom engines**: open the configuration file from plugin settings (**open config**) to add your own search engines\n\n**requires:** `kshell` · **dependencies:** none",
+      "preview": "ksearch_dark.png",
+      "screenshots": [
+        "ksearch_dark.png",
+        "ksearch_light.png"
+      ],
+      "dependencies": [],
+      "settings": [
+        "open config"
+      ],
+      "preserve": [
+        "kshelladdon_ksearch.json"
+      ],
+      "id": "kshelladdon_ksearch",
+      "download_url": "kshelladdon_ksearch/kshelladdon_ksearch.zip"
+    },
+    "kshelladdon_kterminal": {
+      "name": "kshelladdon kterminal",
+      "author": "kriaiss",
+      "version": "1.0.1",
+      "ktools_version": "2.0.0",
+      "description": "interactive zsh terminal tab for kshell",
+      "readme": "interactive macos `zsh` terminal tab built into `kshell` for quick shell commands.\n\n**highlights:**\n- **interactive shell**: opens a full-color `zsh` session with command output scrollback history\n- **selection & shortcuts**: supports text selection, `cmd+c` / `cmd+v`, `ctrl` key combinations, and right-click copy/paste\n\n**requires:** `kshell` · **dependencies:** `pyte`",
+      "preview": "kterminal_dark.png",
+      "screenshots": [
+        "kterminal_dark.png",
+        "kterminal_light.png"
+      ],
+      "dependencies": [
+        "pyte"
+      ],
+      "preserve": [],
+      "id": "kshelladdon_kterminal",
+      "download_url": "kshelladdon_kterminal/kshelladdon_kterminal.zip"
+    },
+    "kshot": {
+      "name": "kshot",
+      "author": "kriaiss",
+      "version": "1.0.2",
+      "ktools_version": "2.0.0",
+      "description": "region screenshot tool saving captures to clipboard and folder",
+      "readme": "region screenshot utility that captures any selected screen area to clipboard and optionally to disk.\n\n**highlights:**\n- **clipboard & folder saving**: copies captured regions straight to the clipboard and optionally saves timestamped png files (`~/pictures/kshots` by default)\n- **controls & hotkey**: trigger with `opt+cmd+backtick` / ⌥⌘+grave (customizable), toggle saving, or pick a target folder in plugin settings\n\n**requires:** macos screen recording permission · **dependencies:** none",
+      "preview": "kshot_dark.png",
+      "screenshots": [
+        "kshot_dark.png",
+        "kshot_light.png"
+      ],
+      "dependencies": [],
+      "settings": [
+        "toggle saving",
+        "select screenshots folder"
+      ],
+      "hotkeys": {
+        "take_screenshot": {
+          "label": "take screenshot",
+          "hotkey": "opt+cmd+`",
+          "callback": "take_screenshot"
+        }
+      },
+      "preserve": [
+        "kshot.json"
+      ],
+      "id": "kshot",
+      "download_url": "kshot/kshot.zip"
+    },
+    "ksystemdisplay": {
+      "name": "ksystemdisplay",
+      "author": "kriaiss",
+      "version": "1.0.4",
+      "ktools_version": "2.0.0",
+      "description": "click-through liquid glass cpu, ram, disk, and network overlay widget",
+      "readme": "click-through floating system monitor showing live hardware usage on your desktop.\n\n**highlights:**\n- **live telemetry**: shows real-time cpu usage and uptime, ram usage, disk space, and network download/upload speeds alongside macos version and chip name\n- **non-intrusive overlay**: floats above windows with liquid glass styling, passes clicks straight through, and stays hidden from app switching\n- **controls & hotkey**: toggle visibility via `opt+cmd+\\` (customizable) or plugin settings\n\n**requires:** none · **dependencies:** `psutil`",
+      "preview": "ksystemdisplay_dark.png",
+      "screenshots": [
+        "ksystemdisplay_dark.png",
+        "ksystemdisplay_light.png"
+      ],
+      "dependencies": [
+        "psutil"
+      ],
+      "settings": [
+        "toggle ksystemdisplay"
+      ],
+      "hotkeys": {
+        "toggle_ksystemdisplay": {
+          "label": "toggle system display",
+          "hotkey": "opt+cmd+\\",
+          "callback": "toggle_ksystemdisplay"
+        }
+      },
+      "preserve": [
+        "ksystemdisplay.json"
+      ],
+      "id": "ksystemdisplay",
+      "download_url": "ksystemdisplay/ksystemdisplay.zip"
+    },
+    "ktextextractor": {
+      "name": "ktextextractor",
+      "author": "kriaiss",
+      "version": "1.0.2",
+      "ktools_version": "2.0.0",
+      "description": "offline screen region text recognition to clipboard",
+      "readme": "screen region ocr tool that captures any area on your display and copies recognized text to the clipboard.\n\n**highlights:**\n- **offline multilingual ocr**: recognizes printed text locally across 9 languages (`english`, `russian`, `simplified chinese`, `spanish`, `german`, `french`, `italian`, `japanese`, `korean`)\n- **instant clipboard copy**: press `opt+cmd+x` (customizable), select an area with text, and paste the extracted result immediately\n\n**requires:** macos screen recording permission · **dependencies:** `pyobjc-framework-vision`",
+      "preview": "ktextextractor_dark.png",
+      "screenshots": [
+        "ktextextractor_dark.png",
+        "ktextextractor_light.png"
+      ],
+      "dependencies": [
+        "pyobjc-framework-vision"
+      ],
+      "hotkeys": {
+        "extract_text": {
+          "label": "extract text",
+          "hotkey": "opt+cmd+x",
+          "callback": "extract_text"
+        }
+      },
+      "preserve": [],
+      "id": "ktextextractor",
+      "download_url": "ktextextractor/ktextextractor.zip"
+    }
+  }
+}
